@@ -74,16 +74,20 @@ export function DrumMachine() {
     <div className="flex min-h-dvh flex-col bg-bg text-fg">
       <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-8 px-4 py-8 md:gap-10 md:px-8 md:py-12">
         <header className="flex items-end justify-between gap-4">
-          <div className="flex flex-col gap-1">
-            <p className="text-xs font-medium tracking-[0.22em] text-muted uppercase">
-              Sequencer
-            </p>
-            <h1 className="font-display text-4xl font-semibold tracking-tight text-fg md:text-5xl">
-              Pulse
-            </h1>
+          <div className="flex items-center gap-3 md:gap-4">
+            <MoonMark className="size-10 shrink-0 text-fg md:size-12" />
+            <div className="flex flex-col gap-1">
+              <h1 className="font-display text-3xl font-semibold leading-[0.95] tracking-tight text-fg md:text-5xl">
+                Pedda
+                <span className="text-muted"> vom Mond</span>
+              </h1>
+              <p className="text-xs font-medium tracking-[0.22em] text-muted uppercase">
+                Pulse · Drum Machine
+              </p>
+            </div>
           </div>
           <p className="hidden max-w-xs text-right text-sm leading-relaxed text-muted sm:block">
-            Sixteen steps. Four voices. Built to click.
+            Sixteen steps. Four voices. From the moon.
           </p>
         </header>
 
@@ -98,9 +102,20 @@ export function DrumMachine() {
             <span className="mx-2 text-border sm:hidden">/</span>
             <span className="sm:hidden">swipe the grid</span>
           </p>
-          <p className="hidden sm:block">Drag across pads to paint. Pattern saved on this device.</p>
+          <p className="hidden sm:block">Pedda vom Mond</p>
         </footer>
       </main>
     </div>
+  );
+}
+
+function MoonMark({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
+      <path
+        fill="currentColor"
+        d="M22 8A10 10 0 1 0 22 24 8 8 0 1 1 22 8z"
+      />
+    </svg>
   );
 }

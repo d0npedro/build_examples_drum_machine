@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "PULSE";
+const APP_NAME = "Pedda vom Mond";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -11,8 +11,12 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: APP_NAME },
-      { name: "description", content: "A 16-step drum machine for kick, snare, hats, and percussion." },
+      {
+        name: "description",
+        content: "Pedda vom Mond — a 16-step drum machine for kick, snare, hats, and percussion.",
+      },
       { name: "theme-color", content: "#0a0a0b" },
+      { name: "apple-mobile-web-app-title", content: APP_NAME },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },

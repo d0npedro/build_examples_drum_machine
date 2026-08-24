@@ -1,4 +1,4 @@
-# PULSE
+# Pedda vom Mond
 
 A 16-step drum machine for kick, snare, hats, and percussion.
 
@@ -14,3 +14,5 @@ Tap pads to program a beat. Press Play. Drag across the grid to paint. Patterns 
 - Per-track mute and volume; click a track name to audition it
 
 Sounds are synthesized in the Web Audio API — no samples required.
+
+Pedda vom Mond
